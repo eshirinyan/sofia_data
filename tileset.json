@@ -1,0 +1,24 @@
+{
+	"asset" : {
+		"version" : "1.1"
+	},
+	"geometricError" : 231.35465820709751,
+	"root" : {
+		"boundingVolume" : {
+			"region" : [ 0.20902365452267785, 1.0069025446287396, 0.2094295460726084, 1.00718322270902, -0.1707282979041338, 145.76907306537032 ]
+		},
+		"refine" : "REPLACE",
+		"geometricError" : 231.35465820709751,
+		"content" : {
+			"uri" : "content/{level}/{x}/{y}.glb"
+		},
+		"implicitTiling" : {
+			"subdivisionScheme" : "QUADTREE",
+			"subtreeLevels" : 4,
+			"availableLevels" : 5,
+			"subtrees" : {
+				"uri" : "subtrees/{level}/{x}/{y}.subtree"
+			}
+		}
+	}
+}
